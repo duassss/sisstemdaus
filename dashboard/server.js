@@ -96,10 +96,20 @@ class DashboardServer {
 
     // API: Test NLP
     this.app.post('/api/test', (req, res) => {
-      const { message } = req.body;
-      if (!message) return res.status(400).json({ error: 'Parameter "message" diperlukan' });
-      const result = this.nlpEngine.processMessage(message);
-      res.json(result);
+      try {
+        const { message } = req.body;
+        if (!message) return res.status(400).json({ error: 'Parameter "message" diperlukan' });
+        
+        if (!this.nlpEngine || !this.nlpEngine.ready) {
+          return res.status(503).json({ error: 'NLP Engine belum siap. Coba beberapa saat lagi.' });
+        }
+        
+        const result = this.nlpEngine.processMessage(message);
+        res.json(result);
+      } catch (err) {
+        console.error('❌ POST /api/test error:', err);
+        res.status(500).json({ error: 'Gagal memproses pesan: ' + err.message });
+      }
     });
 
     // API: Database status

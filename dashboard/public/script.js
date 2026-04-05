@@ -228,15 +228,24 @@ async function testNLP() {
       body: JSON.stringify({ message: msg })
     });
     const d = await res.json();
+    
+    if (!res.ok || d.error) {
+      $('testResult').innerHTML = `<p class="empty-state">❌ ${esc(d.error || 'Gagal menguji NLP')}</p>`;
+      $('testResult').style.display = 'block';
+    } else {
+      $('testResult').style.display = 'block';
+      $('testResult').innerHTML = `
+        <div class="result-row"><span class="result-label">Intent:</span><span class="result-value intent-tag">${esc(d.intent)}</span></div>
+        <div class="result-row"><span class="result-label">Confidence:</span><span class="result-value">${Math.round(d.confidence*100)}% (${d.confidence})</span></div>
+        <div class="result-row"><span class="result-label">Respons:</span><span class="result-value">${esc(d.response)}</span></div>
+        <div class="result-row"><span class="result-label">Entitas:</span><span class="result-value">${d.entities && Object.keys(d.entities).length ? esc(JSON.stringify(d.entities)) : 'Tidak terdeteksi'}</span></div>
+        <div class="result-row"><span class="result-label">Waktu:</span><span class="result-value">${d.processingTime}ms</span></div>
+      `;
+    }
+  } catch (e) {
+    $('testResult').innerHTML = '<p class="empty-state">❌ Tidak dapat terhubung ke server. Pastikan server berjalan.</p>';
     $('testResult').style.display = 'block';
-    $('testResult').innerHTML = `
-      <div class="result-row"><span class="result-label">Intent:</span><span class="result-value intent-tag">${esc(d.intent)}</span></div>
-      <div class="result-row"><span class="result-label">Confidence:</span><span class="result-value">${Math.round(d.confidence*100)}% (${d.confidence})</span></div>
-      <div class="result-row"><span class="result-label">Respons:</span><span class="result-value">${esc(d.response)}</span></div>
-      <div class="result-row"><span class="result-label">Entitas:</span><span class="result-value">${d.entities && Object.keys(d.entities).length ? esc(JSON.stringify(d.entities)) : 'Tidak terdeteksi'}</span></div>
-      <div class="result-row"><span class="result-label">Waktu:</span><span class="result-value">${d.processingTime}ms</span></div>
-    `;
-  } catch (e) { $('testResult').innerHTML = '<p class="empty-state">Gagal menguji NLP</p>'; $('testResult').style.display = 'block'; }
+  }
   $('testBtn').textContent = 'Analisis';
   $('testBtn').disabled = false;
 }

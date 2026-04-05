@@ -10,7 +10,7 @@ module.exports = {
 
   // NLP Settings
   nlp: {
-    confidenceThreshold: 0.01,
+    confidenceThreshold: 0.3,
     language: 'id'
   },
 

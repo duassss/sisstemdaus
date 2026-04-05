@@ -22,13 +22,25 @@
         "p",
         "hallo",
         "woi",
-        "oi"
+        "oi",
+        "kak",
+        "min",
+        "admin",
+        "bot",
+        "bang",
+        "bg",
+        "eh",
+        "yow",
+        "yo",
+        "halooo",
+        "haiii",
+        "woy"
       ],
       "responses": [
-        "Halo! 👋 Selamat datang di Layanan Informasi Akademik Program Studi Sistem Informasi. Ada yang bisa saya bantu?",
-        "Hai! 😊 Saya adalah chatbot layanan akademik Prodi SI. Silakan tanyakan seputar informasi akademik!",
-        "Waalaikumsalam! 🙏 Saya siap membantu Anda terkait informasi akademik Program Studi Sistem Informasi.",
-        "Hello! 🤖 Selamat datang! Saya bisa membantu Anda dengan informasi seputar Prodi Sistem Informasi."
+        "Halo! Selamat datang di Layanan Informasi Akademik Program Studi Sistem Informasi. Ada yang bisa saya bantu?",
+        "Hai! Saya chatbot layanan akademik Prodi SI. Silakan tanyakan seputar informasi akademik!",
+        "Waalaikumsalam! Saya siap membantu kamu terkait informasi akademik Program Studi Sistem Informasi.",
+        "Hello! Selamat datang! Saya bisa bantu kamu soal informasi Prodi Sistem Informasi. Mau tanya apa?"
       ]
     },
     {
@@ -48,13 +60,28 @@
         "oke makasih",
         "sip makasih",
         "tengkyu",
-        "nuhun"
+        "nuhun",
+        "thnks",
+        "thank",
+        "thankyou",
+        "thank u",
+        "tq",
+        "ty",
+        "mksh",
+        "makacih",
+        "okee makasih",
+        "siap makasih",
+        "oke thanks",
+        "ok thanks",
+        "sip thanks",
+        "tengkiuu",
+        "tenkyu"
       ],
       "responses": [
-        "Sama-sama! 😊 Senang bisa membantu informasi akademik Anda!",
-        "Terima kasih kembali! 🙏 Jika ada pertanyaan lain seputar Prodi SI, jangan ragu bertanya ya!",
-        "Kembali kasih! 😊 Semoga informasinya bermanfaat untuk perkuliahan Anda!",
-        "Sama-sama! Semoga sukses kuliahnya ya! 🎓🙏"
+        "Sama-sama! Senang bisa membantu. Kalau ada pertanyaan lain seputar Prodi SI, jangan ragu tanya lagi ya!",
+        "Terima kasih kembali! Semoga informasinya bermanfaat untuk perkuliahan kamu.",
+        "Kembali kasih! Kalau butuh info lain, langsung tanya aja ya.",
+        "Sama-sama! Semoga sukses kuliahnya ya!"
       ]
     },
     {
@@ -71,13 +98,69 @@
         "cukup sekian",
         "sudah cukup",
         "itu saja",
-        "udah itu aja"
+        "udah itu aja",
+        "udah gitu aja",
+        "segitu aja",
+        "cukup",
+        "gitu aja",
+        "yaudah",
+        "ya udah",
+        "yaudah gitu aja",
+        "cabut dulu",
+        "duluan ya",
+        "pamit",
+        "assalamualaikum dulu",
+        "baiklah",
+        "oke sekian"
       ],
       "responses": [
-        "Sampai jumpa! 👋 Semoga sukses kuliahnya di Prodi Sistem Informasi!",
-        "Bye bye! 😊 Jangan ragu untuk kembali bertanya seputar akademik ya!",
-        "Sampai jumpa lagi! 🎓 Semoga informasinya membantu!",
-        "Dadah! 👋 Semangat kuliahnya! Hubungi kami lagi jika perlu info akademik Prodi SI."
+        "Sampai jumpa! Semoga sukses kuliahnya di Prodi Sistem Informasi!",
+        "Bye! Jangan ragu untuk kembali bertanya seputar akademik ya!",
+        "Sampai jumpa lagi! Semoga informasinya membantu.",
+        "Oke, kalau nanti ada pertanyaan lagi, langsung hubungi aja. Semangat kuliahnya!"
+      ]
+    },
+    {
+      "tag": "acknowledgment",
+      "patterns": [
+        "ok",
+        "oke",
+        "okay",
+        "okey",
+        "oke deh",
+        "ok deh",
+        "iya",
+        "iyaa",
+        "oh oke",
+        "oh ok",
+        "oh iya",
+        "ooh",
+        "oh gitu",
+        "oh begitu",
+        "paham",
+        "ngerti",
+        "understood",
+        "siap",
+        "sip",
+        "oke siap",
+        "sipp",
+        "mantap",
+        "mantab",
+        "noted",
+        "baik",
+        "okedeh",
+        "okee",
+        "okeee",
+        "woke",
+        "wokeh",
+        "okeyy",
+        "oke sip"
+      ],
+      "responses": [
+        "Oke! Kalau ada pertanyaan lain, langsung tanya aja ya.",
+        "Siap! Kalau butuh info lain seputar Prodi SI, jangan sungkan tanya.",
+        "Baik. Ada yang mau ditanyakan lagi?",
+        "Oke, kalau masih ada yang kurang jelas, tanya aja lagi ya."
       ]
     },
     {
@@ -95,10 +178,17 @@
         "panduan",
         "apa saja yang bisa ditanyakan",
         "menu",
-        "info apa saja"
+        "info apa saja",
+        "bisa tanya apa aja",
+        "chatbot ini bisa apa",
+        "fungsi chatbot",
+        "fitur apa aja",
+        "bisa nanya apa",
+        "mau nanya dong",
+        "gimana cara pakenya"
       ],
       "responses": [
-        "🤖 Saya bisa membantu Anda dengan informasi berikut:\n\n📚 Informasi Prodi Sistem Informasi:\n• 🏫 Profil, Visi & Misi Prodi\n• 🏢 Fasilitas Prodi\n• 👥 Struktur Organisasi\n• 👨‍🏫 Daftar Dosen SI\n• 📖 Kurikulum\n\n💰 Informasi Keuangan & Beasiswa:\n• 💵 Rincian Biaya SPP\n• 🎯 Info Beasiswa\n\n📋 Prosedur Akademik:\n• 📝 Syarat & Prosedur KKD\n• 🏢 Syarat & Prosedur OJT\n• 📅 Kalender Akademik\n• 📚 Prosedur Semester Pendek\n• 🎓 Prosedur Yudisium & Wisuda\n• 📄 Prosedur Ujian Proposal\n• 📑 Prosedur Ujian Hasil & Tutup\n\nSilakan ketik pertanyaan Anda! 😊"
+        "Saya bisa membantu kamu dengan informasi berikut:\n\nInformasi Prodi Sistem Informasi:\n- Profil, Visi dan Misi Prodi\n- Fasilitas Prodi\n- Struktur Organisasi\n- Daftar Dosen SI\n- Kurikulum\n\nInformasi Keuangan dan Beasiswa:\n- Rincian Biaya SPP\n- Info Beasiswa\n\nProsedur Akademik:\n- Syarat dan Prosedur KKD\n- Syarat dan Prosedur OJT\n- Kalender Akademik\n- Prosedur Semester Pendek\n- Prosedur Yudisium dan Wisuda\n- Prosedur Ujian Proposal\n- Prosedur Ujian Hasil dan Tutup\n\nSilakan ketik pertanyaan kamu!"
       ]
     },
     {
@@ -125,11 +215,16 @@
         "info program studi",
         "deskripsi prodi",
         "tentang si",
-        "tujuan program studi"
+        "tujuan program studi",
+        "prodi si itu apa",
+        "si itu ngapain aja",
+        "jurusan si itu apa",
+        "belajar apa aja di si",
+        "prodi si tuh apa sih"
       ],
       "responses": [
-        "🏫 Profil Program Studi Sistem Informasi:\n\n📋 Program Studi Sistem Informasi bertujuan menghasilkan lulusan yang kompeten di bidang teknologi informasi dan mampu mengembangkan sistem informasi untuk mendukung kebutuhan organisasi.\n\n🎯 Visi:\nMenjadi Program Studi Sistem Informasi yang unggul dan berkualitas dalam pengembangan teknologi informasi.\n\n📌 Misi:\n1. Menyelenggarakan pendidikan berkualitas di bidang Sistem Informasi\n2. Melaksanakan penelitian yang bermanfaat bagi masyarakat\n3. Melaksanakan pengabdian kepada masyarakat\n4. Menjalin kerjasama dengan berbagai pihak\n\nUntuk info lebih lengkap, kunjungi website resmi prodi atau hubungi sekretariat! 😊",
-        "Program Studi Sistem Informasi memiliki visi menjadi prodi unggul di bidang teknologi informasi. Misi kami mencakup pendidikan berkualitas, penelitian, pengabdian masyarakat, dan kerjasama. Untuk detail lengkap, silakan kunjungi website prodi. 🏫"
+        "Profil Program Studi Sistem Informasi:\n\nProgram Studi Sistem Informasi bertujuan menghasilkan lulusan yang kompeten di bidang teknologi informasi dan mampu mengembangkan sistem informasi untuk mendukung kebutuhan organisasi.\n\nVisi:\nMenjadi Program Studi Sistem Informasi yang unggul dan berkualitas dalam pengembangan teknologi informasi.\n\nMisi:\n1. Menyelenggarakan pendidikan berkualitas di bidang Sistem Informasi\n2. Melaksanakan penelitian yang bermanfaat bagi masyarakat\n3. Melaksanakan pengabdian kepada masyarakat\n4. Menjalin kerjasama dengan berbagai pihak\n\nUntuk info lebih lengkap, kunjungi website resmi prodi atau hubungi sekretariat.",
+        "Program Studi Sistem Informasi punya visi jadi prodi unggul di bidang teknologi informasi. Misinya mencakup pendidikan berkualitas, penelitian, pengabdian masyarakat, dan kerjasama. Detail lengkap bisa cek di website prodi."
       ]
     },
     {
@@ -156,11 +251,15 @@
         "sarana prasarana",
         "sarana",
         "prasarana",
-        "fasilitas apa saja"
+        "fasilitas apa saja",
+        "ada wifi ga",
+        "ada lab ga",
+        "kampus ada apa aja",
+        "fasilitas lengkap ga"
       ],
       "responses": [
-        "🏢 Fasilitas Program Studi Sistem Informasi:\n\n💻 Laboratorium:\n• Lab Komputer / Pemrograman\n• Lab Jaringan\n• Lab Basis Data\n• Lab Multimedia\n\n📚 Ruang Akademik:\n• Ruang Kelas ber-AC & LCD Projector\n• Ruang Seminar / Sidang\n• Perpustakaan\n• Ruang Diskusi / Co-working Space\n\n🌐 Teknologi:\n• WiFi kampus gratis\n• Portal SIAKAD online\n• E-Learning\n\n🏢 Fasilitas Umum:\n• Kantin\n• Mushola / Tempat Ibadah\n• Area Parkir\n\nManfaatkan fasilitas prodi sebaik-baiknya ya! 😊",
-        "Prodi SI menyediakan berbagai fasilitas: lab komputer, lab jaringan, lab basis data, ruang kelas ber-AC, perpustakaan, WiFi gratis, dan fasilitas pendukung lainnya. Untuk detail, kunjungi website prodi. 🏢"
+        "Fasilitas Program Studi Sistem Informasi:\n\nLaboratorium:\n- Lab Komputer / Pemrograman\n- Lab Jaringan\n- Lab Basis Data\n- Lab Multimedia\n\nRuang Akademik:\n- Ruang Kelas ber-AC dan LCD Projector\n- Ruang Seminar / Sidang\n- Perpustakaan\n- Ruang Diskusi / Co-working Space\n\nTeknologi:\n- WiFi kampus gratis\n- Portal SIAKAD online\n- E-Learning\n\nFasilitas Umum:\n- Kantin\n- Mushola / Tempat Ibadah\n- Area Parkir\n\nManfaatkan fasilitas prodi sebaik-baiknya ya!",
+        "Prodi SI menyediakan berbagai fasilitas: lab komputer, lab jaringan, lab basis data, ruang kelas ber-AC, perpustakaan, WiFi gratis, dan fasilitas pendukung lainnya. Untuk detail, kunjungi website prodi."
       ]
     },
     {
@@ -184,11 +283,14 @@
         "manajemen prodi",
         "siapa pimpinan prodi",
         "struktur organisasi prodi",
-        "struktur organisasi si"
+        "struktur organisasi si",
+        "kaprodi siapa",
+        "kaprodi si siapa",
+        "yang ngurusin prodi siapa"
       ],
       "responses": [
-        "👥 Struktur Organisasi Prodi Sistem Informasi:\n\n📋 Susunan Organisasi:\n• 👤 Ketua Program Studi (Kaprodi)\n• 👤 Sekretaris Program Studi\n• 👤 Kepala Laboratorium\n• 👤 Koordinator Tugas Akhir\n• 👤 Koordinator KKD\n• 👤 Koordinator OJT\n• 👤 Staf Administrasi / Tata Usaha\n\nUntuk informasi nama pejabat dan kontak, silakan kunjungi website prodi atau hubungi sekretariat! 😊",
-        "Struktur organisasi Prodi SI terdiri dari Kaprodi, Sekretaris Prodi, Kepala Lab, Koordinator TA, Koordinator KKD, Koordinator OJT, dan staf administrasi. Detail nama pejabat bisa dilihat di website prodi. 👥"
+        "Struktur Organisasi Prodi Sistem Informasi:\n\nSusunan Organisasi:\n- Ketua Program Studi (Kaprodi)\n- Sekretaris Program Studi\n- Kepala Laboratorium\n- Koordinator Tugas Akhir\n- Koordinator KKD\n- Koordinator OJT\n- Staf Administrasi / Tata Usaha\n\nUntuk informasi nama pejabat dan kontak, silakan kunjungi website prodi atau hubungi sekretariat.",
+        "Struktur organisasi Prodi SI terdiri dari Kaprodi, Sekretaris Prodi, Kepala Lab, Koordinator TA, Koordinator KKD, Koordinator OJT, dan staf administrasi. Detail nama pejabat bisa dilihat di website prodi."
       ]
     },
     {
@@ -215,11 +317,17 @@
         "dosen tidak tetap",
         "dosen lb",
         "dosen",
-        "nama dosen"
+        "nama dosen",
+        "dosbing",
+        "dosen pembimbing siapa",
+        "pa siapa",
+        "dosen pa saya siapa",
+        "gimana cara hubungi dosen",
+        "nomor dosen"
       ],
       "responses": [
-        "👨‍🏫 Daftar Dosen Program Studi Sistem Informasi:\n\n📋 Informasi dosen meliputi:\n• Dosen Tetap Prodi SI\n• Dosen Tidak Tetap / Luar Biasa\n• Dosen Pembimbing Akademik (PA)\n\n📌 Cara melihat daftar dosen:\n• Kunjungi website resmi Program Studi\n• Cek portal SIAKAD\n\n🕐 Jam konsultasi dosen:\n• Sesuai jadwal masing-masing dosen\n• Hubungi via email atau WA yang tertera di SIAKAD\n\n📌 Dosen Pembimbing Akademik (PA):\n• Ditentukan oleh prodi\n• Konsultasi wajib sebelum pengisian KRS\n\nUntuk daftar lengkap, silakan hubungi sekretariat prodi! 😊",
-        "Daftar dosen Prodi SI bisa dilihat di website prodi atau SIAKAD. Untuk konsultasi dengan dosen PA, silakan hubungi langsung via email/WA yang tertera. Info lengkap hubungi sekretariat prodi. 👨‍🏫"
+        "Daftar Dosen Program Studi Sistem Informasi:\n\nInformasi dosen meliputi:\n- Dosen Tetap Prodi SI\n- Dosen Tidak Tetap / Luar Biasa\n- Dosen Pembimbing Akademik (PA)\n\nCara melihat daftar dosen:\n- Kunjungi website resmi Program Studi\n- Cek portal SIAKAD\n\nJam konsultasi dosen:\n- Sesuai jadwal masing-masing dosen\n- Hubungi via email atau WA yang tertera di SIAKAD\n\nDosen Pembimbing Akademik (PA):\n- Ditentukan oleh prodi\n- Konsultasi wajib sebelum pengisian KRS\n\nUntuk daftar lengkap, silakan hubungi sekretariat prodi.",
+        "Daftar dosen Prodi SI bisa dilihat di website prodi atau SIAKAD. Untuk konsultasi dengan dosen PA, silakan hubungi langsung via email atau WA yang tertera. Info lengkap hubungi sekretariat prodi."
       ]
     },
     {
@@ -244,11 +352,17 @@
         "kurikulum sistem informasi",
         "total sks",
         "berapa sks",
-        "struktur kurikulum"
+        "struktur kurikulum",
+        "matkul apa aja",
+        "matkul semester berapa",
+        "belajar apa aja",
+        "matkul si apa aja",
+        "info kurikulum",
+        "info matkul"
       ],
       "responses": [
-        "📖 Informasi Kurikulum Prodi Sistem Informasi:\n\n📚 Struktur kurikulum:\n• Mata Kuliah Wajib Universitas\n• Mata Kuliah Wajib Prodi\n• Mata Kuliah Pilihan / Peminatan\n• Praktikum\n• KKD (Kuliah Kerja Dakwah)\n• OJT (On The Job Training)\n• Tugas Akhir / Skripsi\n\n📊 Total SKS yang harus ditempuh: ±144 SKS\n\n📋 Untuk melihat daftar mata kuliah lengkap:\n• Cek buku panduan akademik\n• Lihat di portal SIAKAD\n• Kunjungi website program studi\n\n📝 RPS (Rencana Pembelajaran Semester) bisa diminta ke dosen pengampu masing-masing mata kuliah. 😊",
-        "Kurikulum Prodi SI mencakup mata kuliah wajib, pilihan, praktikum, KKD, OJT, dan tugas akhir. Total ±144 SKS. Daftar lengkap bisa dilihat di buku panduan akademik, SIAKAD, atau website prodi. 📖"
+        "Informasi Kurikulum Prodi Sistem Informasi:\n\nStruktur kurikulum:\n- Mata Kuliah Wajib Universitas\n- Mata Kuliah Wajib Prodi\n- Mata Kuliah Pilihan / Peminatan\n- Praktikum\n- KKD (Kuliah Kerja Dakwah)\n- OJT (On The Job Training)\n- Tugas Akhir / Skripsi\n\nTotal SKS yang harus ditempuh: kurang lebih 144 SKS\n\nUntuk melihat daftar mata kuliah lengkap:\n- Cek buku panduan akademik\n- Lihat di portal SIAKAD\n- Kunjungi website program studi\n\nRPS (Rencana Pembelajaran Semester) bisa diminta ke dosen pengampu masing-masing mata kuliah.",
+        "Kurikulum Prodi SI mencakup mata kuliah wajib, pilihan, praktikum, KKD, OJT, dan tugas akhir. Total kurang lebih 144 SKS. Daftar lengkap bisa dilihat di buku panduan akademik, SIAKAD, atau website prodi."
       ]
     },
     {
@@ -271,11 +385,18 @@
         "kapan beasiswa dibuka",
         "pendaftaran beasiswa",
         "beasiswa si",
-        "informasi beasiswa"
+        "informasi beasiswa",
+        "beasiswa apa aja",
+        "ada beasiswa ga",
+        "mau daftar beasiswa",
+        "gimana cara daftar beasiswa",
+        "beasiswa buat mahasiswa",
+        "beasiswa internal",
+        "beasiswa eksternal"
       ],
       "responses": [
-        "🎯 Informasi Beasiswa Prodi Sistem Informasi:\n\n📋 Jenis beasiswa yang tersedia:\n• 🏫 KIP-Kuliah (dari Kemendikbud)\n• 🏆 Beasiswa Prestasi Akademik\n• 💰 Beasiswa Bantuan Biaya Pendidikan\n• 🏢 Beasiswa dari instansi/perusahaan mitra\n\n✅ Syarat umum:\n• Mahasiswa aktif\n• IPK minimal sesuai ketentuan (umumnya ≥ 3.00)\n• Tidak sedang menerima beasiswa lain\n• Melengkapi dokumen yang diminta\n\n📅 Pendaftaran: Cek pengumuman di website kampus atau bagian kemahasiswaan.\n\nHubungi bagian kemahasiswaan untuk info beasiswa terbaru! 😊",
-        "Tersedia berbagai beasiswa seperti KIP-Kuliah, beasiswa prestasi, dan beasiswa dari mitra kampus. Syarat dan jadwal pendaftaran berbeda-beda. Pantau terus pengumuman di website kampus atau hubungi bagian kemahasiswaan. 🎯"
+        "Informasi Beasiswa Prodi Sistem Informasi:\n\nJenis beasiswa yang tersedia:\n- KIP-Kuliah (dari Kemendikbud)\n- Beasiswa Prestasi Akademik\n- Beasiswa Bantuan Biaya Pendidikan\n- Beasiswa dari instansi/perusahaan mitra\n\nSyarat umum:\n- Mahasiswa aktif\n- IPK minimal sesuai ketentuan (umumnya >= 3.00)\n- Tidak sedang menerima beasiswa lain\n- Melengkapi dokumen yang diminta\n\nPendaftaran: Cek pengumuman di website kampus atau bagian kemahasiswaan.\n\nHubungi bagian kemahasiswaan untuk info beasiswa terbaru.",
+        "Ada berbagai beasiswa seperti KIP-Kuliah, beasiswa prestasi, dan beasiswa dari mitra kampus. Syarat dan jadwal pendaftaran berbeda-beda. Pantau terus pengumuman di website kampus atau hubungi bagian kemahasiswaan."
       ]
     },
     {
@@ -309,11 +430,19 @@
         "berapa biaya kuliah",
         "spp per semester",
         "spp si",
-        "biaya semester"
+        "biaya semester",
+        "spp nya berapa",
+        "bayar kuliah berapa",
+        "ukt berapa",
+        "ukt nya berapa sih",
+        "biaya kuliah berapa ya",
+        "bayar spp dimana",
+        "spp telat gimana",
+        "nunggak spp"
       ],
       "responses": [
-        "💰 Rincian Biaya SPP / UKT Prodi Sistem Informasi:\n\n📊 Besaran UKT per semester:\n• Kelompok I: Rp 500.000\n• Kelompok II: Rp 1.000.000\n• Kelompok III: Rp 1.500.000\n• Kelompok IV: Rp 2.000.000\n\n📅 Jatuh tempo: Sebelum perkuliahan dimulai\n🏦 Pembayaran via: Bank yang ditunjuk / Virtual Account\n\n📋 Rincian biaya lain:\n• Biaya Praktikum\n• Biaya KKD\n• Biaya OJT\n• Biaya Wisuda\n\n⚠️ Keterlambatan pembayaran dapat mengakibatkan tidak bisa mengisi KRS.\n\nUntuk rincian lengkap, hubungi bagian keuangan! 😊",
-        "Biaya SPP/UKT Prodi SI berbeda-beda sesuai kelompok UKT masing-masing mahasiswa. Pembayaran dilakukan sebelum masa perkuliahan dimulai melalui bank yang ditunjuk. Hubungi bagian keuangan untuk detail rincian biaya. 💰"
+        "Rincian Biaya SPP / UKT Prodi Sistem Informasi:\n\nBesaran UKT per semester:\n- Kelompok I: Rp 500.000\n- Kelompok II: Rp 1.000.000\n- Kelompok III: Rp 1.500.000\n- Kelompok IV: Rp 2.000.000\n\nJatuh tempo: Sebelum perkuliahan dimulai\nPembayaran via: Bank yang ditunjuk / Virtual Account\n\nRincian biaya lain:\n- Biaya Praktikum\n- Biaya KKD\n- Biaya OJT\n- Biaya Wisuda\n\nCatatan: Keterlambatan pembayaran bisa mengakibatkan tidak bisa mengisi KRS. Untuk rincian lengkap, hubungi bagian keuangan.",
+        "Biaya SPP/UKT Prodi SI berbeda-beda sesuai kelompok UKT masing-masing mahasiswa, mulai dari Rp 500.000 sampai Rp 2.000.000 per semester. Pembayaran dilakukan sebelum masa perkuliahan dimulai melalui bank yang ditunjuk. Kalau telat bayar, bisa kena sanksi ga bisa isi KRS. Hubungi bagian keuangan untuk detail rincian biaya."
       ]
     },
     {
@@ -338,11 +467,16 @@
         "kkd kapan",
         "ketentuan kkd",
         "tata cara kkd",
-        "persyaratan kkd"
+        "persyaratan kkd",
+        "mau daftar kkd",
+        "gimana cara daftar kkd",
+        "kkd gimana sih",
+        "kkd itu apa",
+        "kkd ngapain aja"
       ],
       "responses": [
-        "📝 Informasi Syarat & Prosedur KKD (Kuliah Kerja Dakwah):\n\n✅ Syarat mengambil KKD:\n• Telah menempuh minimal SKS yang ditentukan\n• IPK minimal sesuai ketentuan prodi\n• Sudah lulus mata kuliah prasyarat\n• SPP lunas\n\n📋 Prosedur KKD:\n1️⃣ Pendaftaran KKD di sekretariat prodi\n2️⃣ Pembekalan KKD\n3️⃣ Penentuan lokasi penempatan\n4️⃣ Pelaksanaan KKD di lapangan\n5️⃣ Penyusunan laporan KKD\n6️⃣ Ujian / presentasi KKD\n\n📅 Periode: Sesuai jadwal yang ditentukan prodi\n📊 Bobot: Sesuai kurikulum prodi\n\nHubungi Koordinator KKD untuk info lebih lanjut! 😊",
-        "KKD (Kuliah Kerja Dakwah) bisa diambil setelah memenuhi syarat SKS dan IPK. Prosedur: pendaftaran → pembekalan → pelaksanaan → laporan → ujian. Hubungi koordinator KKD di prodi untuk info lebih lanjut. 📝"
+        "Informasi Syarat dan Prosedur KKD (Kuliah Kerja Dakwah):\n\nSyarat mengambil KKD:\n- Telah menempuh minimal SKS yang ditentukan\n- IPK minimal sesuai ketentuan prodi\n- Sudah lulus mata kuliah prasyarat\n- SPP lunas\n\nProsedur KKD:\n1. Pendaftaran KKD di sekretariat prodi\n2. Pembekalan KKD\n3. Penentuan lokasi penempatan\n4. Pelaksanaan KKD di lapangan\n5. Penyusunan laporan KKD\n6. Ujian / presentasi KKD\n\nPeriode: Sesuai jadwal yang ditentukan prodi\nBobot: Sesuai kurikulum prodi\n\nHubungi Koordinator KKD untuk info lebih lanjut.",
+        "KKD (Kuliah Kerja Dakwah) bisa diambil setelah memenuhi syarat SKS dan IPK. Prosedurnya: pendaftaran, pembekalan, pelaksanaan, laporan, lalu ujian. Hubungi koordinator KKD di prodi untuk info lebih lanjut."
       ]
     },
     {
@@ -373,11 +507,19 @@
         "tata cara ojt",
         "persyaratan ojt",
         "ojt dimana",
-        "durasi ojt"
+        "durasi ojt",
+        "mau daftar ojt",
+        "gimana cara daftar ojt",
+        "ojt berapa lama",
+        "ojt itu apa",
+        "ojt ngapain aja",
+        "magang dimana",
+        "cari tempat magang",
+        "info magang"
       ],
       "responses": [
-        "🏢 Informasi Syarat & Prosedur OJT (On The Job Training):\n\n✅ Syarat mengambil OJT:\n• Telah menempuh minimal SKS yang ditentukan\n• IPK minimal sesuai ketentuan prodi\n• Sudah lulus mata kuliah prasyarat\n• SPP lunas\n\n📋 Prosedur OJT:\n1️⃣ Cari tempat OJT / magang (perusahaan / instansi)\n2️⃣ Ajukan surat pengantar ke sekretariat prodi\n3️⃣ Konfirmasi penerimaan dari perusahaan\n4️⃣ Pelaksanaan OJT (minimal 1-2 bulan)\n5️⃣ Bimbingan dengan dosen pembimbing\n6️⃣ Penyusunan laporan OJT\n7️⃣ Presentasi / seminar OJT\n\n📅 Periode: Umumnya saat libur semester\n📊 Bobot: Sesuai kurikulum prodi\n\nHubungi Koordinator OJT untuk info perusahaan mitra! 😊",
-        "OJT (On The Job Training) bisa diambil setelah memenuhi syarat SKS dan IPK. Durasi 1-2 bulan di perusahaan/instansi. Prosedur: cari tempat → surat pengantar → pelaksanaan → laporan → presentasi. Hubungi koordinator OJT prodi. 🏢"
+        "Informasi Syarat dan Prosedur OJT (On The Job Training):\n\nSyarat mengambil OJT:\n- Telah menempuh minimal SKS yang ditentukan\n- IPK minimal sesuai ketentuan prodi\n- Sudah lulus mata kuliah prasyarat\n- SPP lunas\n\nProsedur OJT:\n1. Cari tempat OJT / magang (perusahaan / instansi)\n2. Ajukan surat pengantar ke sekretariat prodi\n3. Konfirmasi penerimaan dari perusahaan\n4. Pelaksanaan OJT (minimal 1-2 bulan)\n5. Bimbingan dengan dosen pembimbing\n6. Penyusunan laporan OJT\n7. Presentasi / seminar OJT\n\nPeriode: Umumnya saat libur semester\nBobot: Sesuai kurikulum prodi\n\nHubungi Koordinator OJT untuk info perusahaan mitra.",
+        "OJT (On The Job Training) atau magang bisa diambil setelah memenuhi syarat SKS dan IPK. Durasinya 1-2 bulan di perusahaan atau instansi. Prosedurnya: cari tempat, urus surat pengantar, pelaksanaan, laporan, lalu presentasi. Hubungi koordinator OJT di prodi."
       ]
     },
     {
@@ -402,11 +544,25 @@
         "jadwal perkuliahan",
         "kapan kuliah",
         "jadwal krs",
-        "kapan krs"
+        "kapan krs",
+        "krs",
+        "isi krs",
+        "pengisian krs",
+        "krs kapan",
+        "batal tambah",
+        "herregistrasi",
+        "daftar ulang",
+        "kapan masuk",
+        "mulai kuliah kapan",
+        "ujian kapan",
+        "kalender",
+        "kapan uts sih",
+        "uas kapan ya",
+        "jadwal ujian kapan"
       ],
       "responses": [
-        "📅 Kalender Akademik Program Studi Sistem Informasi:\n\n📝 Jadwal Umum per Semester:\n• 📋 Pengisian KRS: Minggu ke-1\n• 📚 Perkuliahan: Minggu ke-2 s/d ke-8\n• 📝 UTS: Minggu ke-9\n• 📚 Perkuliahan: Minggu ke-10 s/d ke-16\n• 📝 UAS: Minggu ke-17 s/d ke-18\n\n📌 Jadwal Penting Lainnya:\n• Herregistrasi / Daftar Ulang\n• Batal Tambah Mata Kuliah\n• Semester Pendek (jika ada)\n• Yudisium & Wisuda\n\n⚠️ Jadwal dapat berubah. Selalu cek pengumuman resmi di website kampus atau SIAKAD.\n\nUntuk kalender akademik lengkap, kunjungi website resmi kampus! 😊",
-        "Kalender akademik bisa dilihat di website resmi kampus atau SIAKAD. Satu semester umumnya 18 minggu termasuk UTS dan UAS. Cek pengumuman terbaru untuk jadwal spesifik. 📅"
+        "Kalender Akademik Program Studi Sistem Informasi:\n\nJadwal Umum per Semester:\n- Pengisian KRS: Minggu ke-1\n- Perkuliahan: Minggu ke-2 sampai ke-8\n- UTS: Minggu ke-9\n- Perkuliahan: Minggu ke-10 sampai ke-16\n- UAS: Minggu ke-17 sampai ke-18\n\nJadwal Penting Lainnya:\n- Herregistrasi / Daftar Ulang\n- Batal Tambah Mata Kuliah\n- Semester Pendek (jika ada)\n- Yudisium dan Wisuda\n\nCatatan: Jadwal dapat berubah. Selalu cek pengumuman resmi di website kampus atau SIAKAD.\n\nUntuk kalender akademik lengkap, kunjungi website resmi kampus.",
+        "Kalender akademik bisa dilihat di website resmi kampus atau SIAKAD. Satu semester umumnya 18 minggu termasuk UTS dan UAS. Cek pengumuman terbaru untuk jadwal spesifik."
       ]
     },
     {
@@ -429,11 +585,15 @@
         "kuliah semester pendek",
         "ambil semester pendek",
         "ketentuan semester pendek",
-        "persyaratan semester pendek"
+        "persyaratan semester pendek",
+        "mau ambil sp",
+        "sp kapan",
+        "sp gimana",
+        "biaya sp berapa"
       ],
       "responses": [
-        "📚 Informasi Prosedur Semester Pendek:\n\n📋 Apa itu Semester Pendek?\nSemester Pendek (SP) adalah kesempatan untuk mengulang atau mengambil mata kuliah di luar semester reguler.\n\n✅ Syarat mengambil Semester Pendek:\n• Mahasiswa aktif\n• Mata kuliah yang diambil pernah ditempuh sebelumnya (untuk perbaikan nilai) atau sesuai ketentuan\n• SPP semester reguler lunas\n• Membayar biaya Semester Pendek\n\n📋 Prosedur:\n1️⃣ Cek pengumuman pembukaan Semester Pendek\n2️⃣ Daftar di sekretariat prodi / SIAKAD\n3️⃣ Bayar biaya Semester Pendek\n4️⃣ Ikuti perkuliahan sesuai jadwal\n5️⃣ Ikuti UTS dan UAS Semester Pendek\n\n📊 Maksimal SKS: Sesuai ketentuan kampus\n📅 Periode: Biasanya saat libur antar semester\n\nHubungi bagian akademik untuk info lebih lanjut! 😊",
-        "Semester Pendek (SP) dilaksanakan saat libur antar semester untuk mengulang/memperbaiki nilai. Syarat: mahasiswa aktif, SPP lunas, bayar biaya SP. Daftar di sekretariat prodi atau SIAKAD. 📚"
+        "Informasi Prosedur Semester Pendek:\n\nApa itu Semester Pendek?\nSemester Pendek (SP) adalah kesempatan untuk mengulang atau mengambil mata kuliah di luar semester reguler.\n\nSyarat mengambil Semester Pendek:\n- Mahasiswa aktif\n- Mata kuliah yang diambil pernah ditempuh sebelumnya (untuk perbaikan nilai) atau sesuai ketentuan\n- SPP semester reguler lunas\n- Membayar biaya Semester Pendek\n\nProsedur:\n1. Cek pengumuman pembukaan Semester Pendek\n2. Daftar di sekretariat prodi / SIAKAD\n3. Bayar biaya Semester Pendek\n4. Ikuti perkuliahan sesuai jadwal\n5. Ikuti UTS dan UAS Semester Pendek\n\nMaksimal SKS: Sesuai ketentuan kampus\nPeriode: Biasanya saat libur antar semester\n\nHubungi bagian akademik untuk info lebih lanjut.",
+        "Semester Pendek (SP) dilaksanakan saat libur antar semester untuk mengulang atau memperbaiki nilai. Syaratnya: mahasiswa aktif, SPP lunas, dan bayar biaya SP. Daftar di sekretariat prodi atau SIAKAD."
       ]
     },
     {
@@ -441,6 +601,14 @@
       "patterns": [
         "wisuda",
         "yudisium",
+        "info wisuda",
+        "info yudisium",
+        "informasi wisuda",
+        "informasi yudisium",
+        "tanya wisuda",
+        "mau wisuda",
+        "persiapan wisuda",
+        "info kelulusan",
         "kapan wisuda",
         "daftar wisuda",
         "syarat wisuda",
@@ -463,11 +631,15 @@
         "jadwal yudisium",
         "kapan yudisium",
         "tata cara wisuda",
-        "prosedur yudisium dan wisuda"
+        "prosedur yudisium dan wisuda",
+        "wisuda kapan ya",
+        "gimana cara daftar wisuda",
+        "mau ambil ijazah",
+        "wisuda gimana prosedurnya"
       ],
       "responses": [
-        "🎓 Informasi Prosedur Yudisium & Wisuda:\n\n📋 Syarat Yudisium:\n• Telah menyelesaikan seluruh SKS (minimal 144 SKS)\n• Lulus ujian skripsi / tugas akhir\n• IPK minimal 2.00\n• Tidak memiliki tunggakan SPP\n• Sudah menyelesaikan KKD dan OJT\n\n📋 Syarat Pendaftaran Wisuda:\n• Sudah dinyatakan lulus yudisium\n• Bebas pustaka & administrasi\n• Mengumpulkan berkas wisuda lengkap\n• Membayar biaya wisuda\n\n📄 Berkas Wisuda:\n• Fotokopi transkrip\n• Pas foto\n• Bukti bebas pustaka\n• Bukti lunas SPP\n• Formulir pendaftaran wisuda\n\n📅 Jadwal: Yudisium dan wisuda diadakan sesuai jadwal rektorat.\n\nKunjungi bagian akademik untuk info lebih detail! 😊",
-        "Prosedur yudisium & wisuda: pastikan semua SKS terpenuhi (144 SKS), skripsi lulus, SPP lunas, KKD & OJT selesai. Setelah yudisium, daftar wisuda dengan melengkapi berkas. Jadwal sesuai ketentuan rektorat. 🎓"
+        "Informasi Prosedur Yudisium dan Wisuda:\n\nSyarat Yudisium:\n- Telah menyelesaikan seluruh SKS (minimal 144 SKS)\n- Lulus ujian skripsi / tugas akhir\n- IPK minimal 2.00\n- Tidak memiliki tunggakan SPP\n- Sudah menyelesaikan KKD dan OJT\n\nSyarat Pendaftaran Wisuda:\n- Sudah dinyatakan lulus yudisium\n- Bebas pustaka dan administrasi\n- Mengumpulkan berkas wisuda lengkap\n- Membayar biaya wisuda\n\nBerkas Wisuda:\n- Fotokopi transkrip\n- Pas foto\n- Bukti bebas pustaka\n- Bukti lunas SPP\n- Formulir pendaftaran wisuda\n\nJadwal: Yudisium dan wisuda diadakan sesuai jadwal rektorat.\n\nKunjungi bagian akademik untuk info lebih detail.",
+        "Prosedur yudisium dan wisuda: pastikan semua SKS terpenuhi (144 SKS), skripsi lulus, SPP lunas, KKD dan OJT selesai. Setelah yudisium, daftar wisuda dengan melengkapi berkas. Jadwal sesuai ketentuan rektorat."
       ]
     },
     {
@@ -492,11 +664,17 @@
         "prosedur sempro",
         "persyaratan ujian proposal",
         "bimbingan proposal",
-        "proposal tugas akhir"
+        "proposal tugas akhir",
+        "mau sempro",
+        "mau daftar sempro",
+        "sempro gimana",
+        "gimana cara daftar sempro",
+        "syarat sempro apa aja",
+        "sempro kapan"
       ],
       "responses": [
-        "📄 Informasi Prosedur Ujian Proposal (Seminar Proposal):\n\n✅ Syarat Ujian Proposal:\n• Telah menempuh minimal SKS yang ditentukan\n• IPK minimal sesuai ketentuan prodi\n• Sudah lulus mata kuliah prasyarat (Metodologi Penelitian, dll)\n• Proposal disetujui oleh dosen pembimbing\n• Tidak memiliki tunggakan SPP\n\n📋 Prosedur:\n1️⃣ Konsultasi judul dengan dosen pembimbing\n2️⃣ Menyusun proposal (Bab 1-3)\n3️⃣ Bimbingan proposal dengan dosen pembimbing\n4️⃣ Mendapatkan persetujuan (ACC) dari dosen pembimbing\n5️⃣ Mendaftar ujian proposal di sekretariat prodi\n6️⃣ Melengkapi berkas pendaftaran\n7️⃣ Ujian / Seminar Proposal\n\n📄 Berkas pendaftaran:\n• Proposal yang sudah di-ACC\n• Lembar persetujuan pembimbing\n• Transkrip nilai\n• Bukti lunas SPP\n\nHubungi koordinator tugas akhir untuk info lebih lanjut! 😊",
-        "Ujian Proposal (Sempro) bisa diambil setelah proposal di-ACC dosen pembimbing. Prosedur: susun proposal → bimbingan → ACC pembimbing → daftar di prodi → ujian. Hubungi koordinator TA untuk jadwal dan info. 📄"
+        "Informasi Prosedur Ujian Proposal (Seminar Proposal):\n\nSyarat Ujian Proposal:\n- Telah menempuh minimal SKS yang ditentukan\n- IPK minimal sesuai ketentuan prodi\n- Sudah lulus mata kuliah prasyarat (Metodologi Penelitian, dll)\n- Proposal disetujui oleh dosen pembimbing\n- Tidak memiliki tunggakan SPP\n\nProsedur:\n1. Konsultasi judul dengan dosen pembimbing\n2. Menyusun proposal (Bab 1-3)\n3. Bimbingan proposal dengan dosen pembimbing\n4. Mendapatkan persetujuan (ACC) dari dosen pembimbing\n5. Mendaftar ujian proposal di sekretariat prodi\n6. Melengkapi berkas pendaftaran\n7. Ujian / Seminar Proposal\n\nBerkas pendaftaran:\n- Proposal yang sudah di-ACC\n- Lembar persetujuan pembimbing\n- Transkrip nilai\n- Bukti lunas SPP\n\nHubungi koordinator tugas akhir untuk info lebih lanjut.",
+        "Ujian Proposal (Sempro) bisa diambil setelah proposal di-ACC dosen pembimbing. Prosedurnya: susun proposal, bimbingan, ACC pembimbing, daftar di prodi, lalu ujian. Hubungi koordinator TA untuk jadwal dan info."
       ]
     },
     {
@@ -524,11 +702,17 @@
         "tata cara sidang",
         "berkas sidang",
         "daftar sidang skripsi",
-        "seminar hasil dan tutup"
+        "seminar hasil dan tutup",
+        "mau sidang",
+        "mau daftar sidang",
+        "sidang gimana",
+        "gimana cara daftar sidang",
+        "sidang kapan",
+        "syarat sidang apa aja"
       ],
       "responses": [
-        "📑 Informasi Prosedur Ujian Hasil & Tutup:\n\n📌 Ujian Hasil (Seminar Hasil):\n✅ Syarat:\n• Sudah lulus ujian proposal\n• Penelitian / implementasi sudah selesai\n• Skripsi (Bab 1-5) disetujui dosen pembimbing\n• SPP lunas\n\n📋 Prosedur Ujian Hasil:\n1️⃣ Menyelesaikan penelitian\n2️⃣ Menyusun skripsi lengkap\n3️⃣ Bimbingan dengan dosen pembimbing\n4️⃣ ACC dari dosen pembimbing\n5️⃣ Daftar ujian hasil di sekretariat prodi\n6️⃣ Ujian / Seminar Hasil\n\n📌 Sidang Tutup:\n• Dilaksanakan setelah revisi dari ujian hasil selesai\n• Revisi disetujui oleh dosen penguji & pembimbing\n• Menyerahkan skripsi final yang sudah dijilid\n\n📄 Berkas: Skripsi ACC, lembar persetujuan, transkrip, bukti lunas SPP\n\nHubungi koordinator tugas akhir untuk info lebih lanjut! 😊",
-        "Ujian Hasil dilaksanakan setelah penelitian selesai dan skripsi di-ACC pembimbing. Setelah revisi ujian hasil, dilanjutkan Sidang Tutup. Hubungi koordinator TA untuk prosedur dan jadwal lengkap. 📑"
+        "Informasi Prosedur Ujian Hasil dan Tutup:\n\nUjian Hasil (Seminar Hasil):\nSyarat:\n- Sudah lulus ujian proposal\n- Penelitian / implementasi sudah selesai\n- Skripsi (Bab 1-5) disetujui dosen pembimbing\n- SPP lunas\n\nProsedur Ujian Hasil:\n1. Menyelesaikan penelitian\n2. Menyusun skripsi lengkap\n3. Bimbingan dengan dosen pembimbing\n4. ACC dari dosen pembimbing\n5. Daftar ujian hasil di sekretariat prodi\n6. Ujian / Seminar Hasil\n\nSidang Tutup:\n- Dilaksanakan setelah revisi dari ujian hasil selesai\n- Revisi disetujui oleh dosen penguji dan pembimbing\n- Menyerahkan skripsi final yang sudah dijilid\n\nBerkas: Skripsi ACC, lembar persetujuan, transkrip, bukti lunas SPP\n\nHubungi koordinator tugas akhir untuk info lebih lanjut.",
+        "Ujian Hasil dilaksanakan setelah penelitian selesai dan skripsi di-ACC pembimbing. Setelah revisi ujian hasil, dilanjutkan Sidang Tutup. Hubungi koordinator TA untuk prosedur dan jadwal lengkap."
       ]
     },
     {
@@ -549,12 +733,47 @@
         "ribet",
         "bermasalah",
         "problem",
-        "complaint"
+        "complaint",
+        "kenapa ga bisa",
+        "kok ga bisa",
+        "error nih",
+        "ribet banget",
+        "susah amat",
+        "males",
+        "bingung",
+        "ga ngerti"
       ],
       "responses": [
-        "Mohon maaf atas ketidaknyamanannya 🙏 Bisa jelaskan lebih detail masalah akademik yang Anda alami? Kami akan segera membantu menyelesaikannya.",
-        "Kami sangat menyesal mendengar hal tersebut 😔 Silakan sampaikan keluhan Anda secara detail. Untuk penanganan lebih lanjut, Anda juga bisa menghubungi:\n📞 Sekretariat Prodi SI\n📧 Email prodi\n📱 WA admin prodi",
-        "Terima kasih atas feedback-nya 🙏 Keluhan Anda sangat penting bagi kami. Mohon jelaskan detailnya agar kami bisa segera menangani, atau hubungi langsung sekretariat Prodi Sistem Informasi."
+        "Mohon maaf atas ketidaknyamanannya. Bisa jelaskan lebih detail masalah akademik yang kamu alami? Kami akan segera membantu.",
+        "Kami menyesal mendengar hal tersebut. Silakan sampaikan keluhan kamu secara detail. Untuk penanganan lebih lanjut, bisa juga menghubungi:\n- Sekretariat Prodi SI\n- Email prodi\n- WA admin prodi",
+        "Terima kasih atas feedback-nya. Keluhan kamu sangat penting bagi kami. Mohon jelaskan detailnya supaya bisa segera ditangani, atau hubungi langsung sekretariat Prodi Sistem Informasi."
+      ]
+    },
+    {
+      "tag": "tanya_info_umum",
+      "patterns": [
+        "info",
+        "informasi",
+        "mau tanya",
+        "mau nanya",
+        "tanya dong",
+        "nanya dong",
+        "minta info",
+        "minta informasi",
+        "butuh info",
+        "butuh informasi",
+        "cari info",
+        "cari informasi",
+        "mau tanya dong",
+        "nanya boleh ga",
+        "boleh nanya",
+        "tanya",
+        "nanya"
+      ],
+      "responses": [
+        "Info tentang apa nih? Berikut topik yang bisa saya bantu:\n\nAkademik:\n- Profil dan Visi Misi Prodi\n- Kurikulum dan Mata Kuliah\n- Kalender Akademik\n- Daftar Dosen\n\nKeuangan dan Beasiswa:\n- Rincian Biaya SPP\n- Info Beasiswa\n\nProsedur:\n- KKD dan OJT\n- Semester Pendek\n- Ujian Proposal\n- Ujian Hasil dan Tutup\n- Yudisium dan Wisuda\n\nSilakan ketik topik yang ingin kamu ketahui.",
+        "Informasi tentang apa ya? Coba sebutkan topiknya, misalnya:\n- \"info wisuda\"\n- \"info spp\"\n- \"info beasiswa\"\n- \"info ojt\"\n- \"info kurikulum\"\n\nAtau ketik \"help\" untuk melihat semua topik yang tersedia.",
+        "Boleh, mau tanya tentang apa? Saya bisa bantu informasi seputar:\n- Prodi Sistem Informasi\n- Biaya SPP/UKT\n- Beasiswa\n- KKD, OJT, Semester Pendek\n- Wisuda dan Yudisium\n- Ujian Proposal/Hasil/Tutup\n\nSilakan ketik pertanyaan kamu."
       ]
     }
   ]
