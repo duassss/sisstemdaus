@@ -70,13 +70,23 @@ class DashboardServer {
         const logs = this.waClient.getLogs(1000);
         const status = this.waClient.getStatus();
         const intentDist = {};
-        logs.forEach(l => { intentDist[l.intent] = (intentDist[l.intent] || 0) + 1; });
+        let totalConfidence = 0;
+        let defaultCount = 0;
+        logs.forEach(l => {
+          intentDist[l.intent] = (intentDist[l.intent] || 0) + 1;
+          totalConfidence += (l.confidence || 0);
+          if (l.isDefaultResponse) defaultCount++;
+        });
+        const avgConf = logs.length > 0 ? Math.round((totalConfidence / logs.length) * 1000) / 1000 : 0;
+        const defRate = logs.length > 0 ? Math.round((defaultCount / logs.length) * 100) : 0;
         res.json({
           totalMessages: status.stats.messagesReceived,
           totalResponses: status.stats.messagesSent,
-          averageConfidence: 0,
+          averageConfidence: avgConf,
+          defaultResponseRate: defRate,
           intentDistribution: intentDist,
-          uptime: status.uptime
+          uptime: status.uptime,
+          startTime: status.stats.startTime
         });
       }
     });
@@ -95,7 +105,7 @@ class DashboardServer {
     });
 
     // API: Test NLP
-    this.app.post('/api/test', (req, res) => {
+    this.app.post('/api/test', async (req, res) => {
       try {
         const { message } = req.body;
         if (!message) return res.status(400).json({ error: 'Parameter "message" diperlukan' });
@@ -105,6 +115,40 @@ class DashboardServer {
         }
         
         const result = this.nlpEngine.processMessage(message);
+
+        // --- Simpan Log Test ke Statistik Dashboard ---
+        const logEntry = {
+          timestamp: new Date().toISOString(),
+          from: 'Test Tool (Dashboard)',
+          message: message,
+          intent: result.intent,
+          confidence: result.confidence,
+          response: result.response,
+          isDefaultResponse: result.isDefaultResponse,
+          entities: result.entities,
+          processingTime: result.processingTime
+        };
+
+        if (this.waClient) {
+          this.waClient.stats.messagesReceived++;
+          this.waClient.stats.messagesSent++;
+          this.waClient.stats.lastMessageTime = new Date().toISOString();
+
+          if (this.waClient.logs) {
+            this.waClient.logs.unshift(logEntry);
+            if (this.waClient.logs.length > this.waClient.maxLogs) {
+              this.waClient.logs = this.waClient.logs.slice(0, this.waClient.maxLogs);
+            }
+          }
+          
+          if (this.waClient.useDatabase) {
+            try {
+              await db.saveConversationLog(logEntry);
+            } catch (ignoreErr) {}
+          }
+        }
+        // ---------------------------------------------
+        
         res.json(result);
       } catch (err) {
         console.error('❌ POST /api/test error:', err);
@@ -140,6 +184,20 @@ class DashboardServer {
     const fs = require('fs');
     const intentsFilePath = path.join(__dirname, '..', 'data', 'intents.json');
     const entitiesFilePath = path.join(__dirname, '..', 'data', 'entities.json');
+
+    // Helper: auto-reload NLP Engine setelah data intent berubah
+    const autoReloadNLP = () => {
+      try {
+        const data = readIntents();
+        const entitiesResolved = require.resolve(entitiesFilePath);
+        delete require.cache[entitiesResolved];
+        const entData = require(entitiesFilePath);
+        this.nlpEngine.initialize(data.intents, entData);
+        console.log('🔄 NLP Engine otomatis di-reload setelah perubahan intent');
+      } catch (err) {
+        console.error('⚠️ Gagal auto-reload NLP Engine:', err.message);
+      }
+    };
 
     // Helper: baca intents.json tanpa cache
     const readIntents = () => {
@@ -202,8 +260,9 @@ class DashboardServer {
 
         data.intents.push({ tag, patterns: patternsArr, responses: responsesArr });
         writeIntents(data);
+        autoReloadNLP();
 
-        res.json({ success: true, message: `Intent "${tag}" berhasil ditambahkan`, total: data.intents.length });
+        res.json({ success: true, message: `Intent "${tag}" berhasil ditambahkan (NLP auto-reload ✅)`, total: data.intents.length });
       } catch (err) {
         console.error('❌ POST /api/intents error:', err);
         res.status(500).json({ error: err.message });
@@ -229,7 +288,8 @@ class DashboardServer {
         }
 
         writeIntents(data);
-        res.json({ success: true, message: `Intent "${tag}" berhasil diperbarui`, intent: data.intents[idx] });
+        autoReloadNLP();
+        res.json({ success: true, message: `Intent "${tag}" berhasil diperbarui (NLP auto-reload ✅)`, intent: data.intents[idx] });
       } catch (err) {
         console.error('❌ PUT /api/intents error:', err);
         res.status(500).json({ error: err.message });
@@ -248,7 +308,8 @@ class DashboardServer {
 
         data.intents.splice(idx, 1);
         writeIntents(data);
-        res.json({ success: true, message: `Intent "${tag}" berhasil dihapus`, total: data.intents.length });
+        autoReloadNLP();
+        res.json({ success: true, message: `Intent "${tag}" berhasil dihapus (NLP auto-reload ✅)`, total: data.intents.length });
       } catch (err) {
         console.error('❌ DELETE /api/intents error:', err);
         res.status(500).json({ error: err.message });

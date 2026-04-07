@@ -289,8 +289,8 @@
         "yang ngurusin prodi siapa"
       ],
       "responses": [
-        "Struktur Organisasi Prodi Sistem Informasi:\n\nSusunan Organisasi:\n- Ketua Program Studi (Kaprodi)\n- Sekretaris Program Studi\n- Kepala Laboratorium\n- Koordinator Tugas Akhir\n- Koordinator KKD\n- Koordinator OJT\n- Staf Administrasi / Tata Usaha\n\nUntuk informasi nama pejabat dan kontak, silakan kunjungi website prodi atau hubungi sekretariat.",
-        "Struktur organisasi Prodi SI terdiri dari Kaprodi, Sekretaris Prodi, Kepala Lab, Koordinator TA, Koordinator KKD, Koordinator OJT, dan staf administrasi. Detail nama pejabat bisa dilihat di website prodi."
+        "dosen si umgo",
+        "dosen"
       ]
     },
     {
@@ -326,8 +326,7 @@
         "nomor dosen"
       ],
       "responses": [
-        "Daftar Dosen Program Studi Sistem Informasi:\n\nInformasi dosen meliputi:\n- Dosen Tetap Prodi SI\n- Dosen Tidak Tetap / Luar Biasa\n- Dosen Pembimbing Akademik (PA)\n\nCara melihat daftar dosen:\n- Kunjungi website resmi Program Studi\n- Cek portal SIAKAD\n\nJam konsultasi dosen:\n- Sesuai jadwal masing-masing dosen\n- Hubungi via email atau WA yang tertera di SIAKAD\n\nDosen Pembimbing Akademik (PA):\n- Ditentukan oleh prodi\n- Konsultasi wajib sebelum pengisian KRS\n\nUntuk daftar lengkap, silakan hubungi sekretariat prodi.",
-        "Daftar dosen Prodi SI bisa dilihat di website prodi atau SIAKAD. Untuk konsultasi dengan dosen PA, silakan hubungi langsung via email atau WA yang tertera. Info lengkap hubungi sekretariat prodi."
+        "kaprodi dll"
       ]
     },
     {
@@ -395,7 +394,20 @@
         "beasiswa eksternal"
       ],
       "responses": [
-        "Informasi Beasiswa Prodi Sistem Informasi:\n\nJenis beasiswa yang tersedia:\n- KIP-Kuliah (dari Kemendikbud)\n- Beasiswa Prestasi Akademik\n- Beasiswa Bantuan Biaya Pendidikan\n- Beasiswa dari instansi/perusahaan mitra\n\nSyarat umum:\n- Mahasiswa aktif\n- IPK minimal sesuai ketentuan (umumnya >= 3.00)\n- Tidak sedang menerima beasiswa lain\n- Melengkapi dokumen yang diminta\n\nPendaftaran: Cek pengumuman di website kampus atau bagian kemahasiswaan.\n\nHubungi bagian kemahasiswaan untuk info beasiswa terbaru.",
+        "Informasi Beasiswa Prodi Sistem Informasi:",
+        "Jenis beasiswa yang tersedia:",
+        "- KIP-Kuliah (dari Kemendikbud)",
+        "- Beasiswa Prestasi Akademik",
+        "- Beasiswa Bantuan Biaya Pendidikan",
+        "- Beasiswa dari instansi/perusahaan mitra",
+        "- persyerikatan muhammadiyah",
+        "Syarat umum:",
+        "- Mahasiswa aktif",
+        "- IPK minimal sesuai ketentuan (umumnya >= 3.00)",
+        "- Tidak sedang menerima beasiswa lain",
+        "- Melengkapi dokumen yang diminta",
+        "Pendaftaran: Cek pengumuman di website kampus atau bagian kemahasiswaan.",
+        "Hubungi bagian kemahasiswaan untuk info beasiswa terbaru.",
         "Ada berbagai beasiswa seperti KIP-Kuliah, beasiswa prestasi, dan beasiswa dari mitra kampus. Syarat dan jadwal pendaftaran berbeda-beda. Pantau terus pengumuman di website kampus atau hubungi bagian kemahasiswaan."
       ]
     },
@@ -747,6 +759,27 @@
         "Mohon maaf atas ketidaknyamanannya. Bisa jelaskan lebih detail masalah akademik yang kamu alami? Kami akan segera membantu.",
         "Kami menyesal mendengar hal tersebut. Silakan sampaikan keluhan kamu secara detail. Untuk penanganan lebih lanjut, bisa juga menghubungi:\n- Sekretariat Prodi SI\n- Email prodi\n- WA admin prodi",
         "Terima kasih atas feedback-nya. Keluhan kamu sangat penting bagi kami. Mohon jelaskan detailnya supaya bisa segera ditangani, atau hubungi langsung sekretariat Prodi Sistem Informasi."
+      ]
+    },
+    {
+      "tag": "tanya_libur",
+      "patterns": [
+        "libur",
+        "kapan libur",
+        "info libur",
+        "jadwal libur",
+        "libur semester",
+        "kapan libur semester",
+        "liburan kapan",
+        "libur nasional",
+        "tanya libur",
+        "hari libur",
+        "kapan liburan",
+        "pengumuman libur"
+      ],
+      "responses": [
+        "Jadwal libur (termasuk libur semester, hari raya, dan cuti bersama) biasanya mengikuti Kalender Akademik universitas dan pengumuman resmi rektorat. Pastikan pantau informasi resmi dari kampus ya!",
+        "Untuk informasi libur dan cuti perkuliahan, biasanya disesuaikan dengan Kalender Akademik. Silakan tunggu edaran surat resmi dari universitas."
       ]
     },
     {
