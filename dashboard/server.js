@@ -23,6 +23,9 @@ class DashboardServer {
     this.app.use(express.json());
     this.app.use(express.static(path.join(__dirname, 'public')));
 
+    // =========================================================================
+    // 👇👇👇 [SKRIPSI] API JEMBATAN UNTUK MENGIRIM QR CODE KE WEB 👇👇👇
+    // =========================================================================
     // API: QR Code untuk scan di dashboard
     this.app.get('/api/qr', (req, res) => {
       const qr = this.waClient.getQRCode();
@@ -256,7 +259,8 @@ class DashboardServer {
         }
 
         const patternsArr = Array.isArray(patterns) ? patterns : patterns.split('\n').map(p => p.trim()).filter(Boolean);
-        const responsesArr = Array.isArray(responses) ? responses : responses.split('\n').map(r => r.trim()).filter(Boolean);
+        // FIX: Jangan pecah response berdasarkan enter/newline, biarkan menjadi 1 kesatuan paragraf panjang
+        const responsesArr = Array.isArray(responses) ? responses : [responses.trim()];
 
         data.intents.push({ tag, patterns: patternsArr, responses: responsesArr });
         writeIntents(data);
@@ -284,7 +288,8 @@ class DashboardServer {
           data.intents[idx].patterns = Array.isArray(patterns) ? patterns : patterns.split('\n').map(p => p.trim()).filter(Boolean);
         }
         if (responses) {
-          data.intents[idx].responses = Array.isArray(responses) ? responses : responses.split('\n').map(r => r.trim()).filter(Boolean);
+          // FIX: Jangan pecah response berdasarkan enter/newline, biarkan menjadi 1 kesatuan paragraf panjang
+          data.intents[idx].responses = Array.isArray(responses) ? responses : [responses.trim()];
         }
 
         writeIntents(data);

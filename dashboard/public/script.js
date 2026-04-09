@@ -45,6 +45,9 @@ function maskPhone(sender) {
   return num;
 }
 
+// =========================================================================
+// 👇👇👇 [SKRIPSI] KODE UNTUK MENAMPILKAN BARCODE KE LAYAR WEB 👇👇👇
+// =========================================================================
 // ========== QR CODE ==========
 async function updateQR() {
   try {
@@ -268,7 +271,7 @@ async function loadIntents() {
     $('intentsList').innerHTML = d.intents.map((intent, i) => {
       const patterns = intent.patterns.slice(0, 8).map(p => esc(p)).join(', ');
       const extra = intent.patterns.length > 8 ? ` +${intent.patterns.length - 8} lagi` : '';
-      const responses = intent.responses.map(r => '• ' + esc(r)).join('<br>');
+      const responses = intent.responses.map(r => '• ' + esc(r).replace(/\n/g, '<br>')).join('<br><br>');
       return `<div class="intent-card">
         <div class="intent-card-header">
           <span class="intent-card-tag">${esc(intent.tag)}</span>
