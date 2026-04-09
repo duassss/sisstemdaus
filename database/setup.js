@@ -10,7 +10,9 @@
 
 const mysql = require('mysql2/promise');
 const config = require('../config');
-
+// =========================================================================
+// 👇👇👇 [SKRIPSI] BAGIAN INI ADALAH KODE UNTUK MEMBUAT DATABASE & TABEL BARU 👇👇👇
+// =========================================================================
 async function setupDatabase() {
   console.log('');
   console.log('🗄️  ════════════════════════════════');

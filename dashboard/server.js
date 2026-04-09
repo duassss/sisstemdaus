@@ -40,6 +40,9 @@ class DashboardServer {
       }
     });
 
+    // =========================================================================
+    // 👇👇👇 [SKRIPSI] BAGIAN INI ADALAH KODE UNTUK MENGIRIM STATUS APLIKASI KE WEB 👇👇👇
+    // =========================================================================
     // API: Status
     this.app.get('/api/status', (req, res) => {
       const waStatus = this.waClient.getStatus();
@@ -51,6 +54,9 @@ class DashboardServer {
       });
     });
 
+    // =========================================================================
+    // 👇👇👇 [SKRIPSI] BAGIAN INI ADALAH KODE UNTUK MENGAMBIL DATA STATISTIK DARI DATABASE 👇👇👇
+    // =========================================================================
     // API: Statistik (dari MySQL)
     this.app.get('/api/stats', async (req, res) => {
       try {
@@ -94,6 +100,9 @@ class DashboardServer {
       }
     });
 
+    // =========================================================================
+    // 👇👇👇 [SKRIPSI] BAGIAN INI ADALAH KODE UNTUK MENAMPILKAN RIWAYAT CHAT DI DASHBOARD 👇👇👇
+    // =========================================================================
     // API: Log (dari MySQL)
     this.app.get('/api/logs', async (req, res) => {
       const limit = parseInt(req.query.limit) || 50;
@@ -107,6 +116,9 @@ class DashboardServer {
       }
     });
 
+    // =========================================================================
+    // 👇👇👇 [SKRIPSI] BAGIAN INI ADALAH KODE UNTUK FITUR UJICOBA CHATBOT DI TAMPILAN WEB 👇👇👇
+    // =========================================================================
     // API: Test NLP
     this.app.post('/api/test', async (req, res) => {
       try {
@@ -165,6 +177,9 @@ class DashboardServer {
       res.json({ connected, database: 'MySQL' });
     });
 
+    // =========================================================================
+    // 👇👇👇 [SKRIPSI] BAGIAN INI ADALAH KODE UNTUK MELIHAT DAFTAR PENGGUNA BOT 👇👇👇
+    // =========================================================================
     // API: Daftar pengguna chatbot
     this.app.get('/api/users', async (req, res) => {
       try {
@@ -182,6 +197,9 @@ class DashboardServer {
       }
     });
 
+    // =========================================================================
+    // 👇👇👇 [SKRIPSI] BAGIAN INI ADALAH KODE UNTUK MENGELOLA PENGETAHUAN BOT (INTENT) 👇👇👇
+    // =========================================================================
     // ========== INTENT MANAGEMENT API ==========
 
     const fs = require('fs');

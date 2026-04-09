@@ -12,7 +12,9 @@ let pool = null;
 /**
  * Mendapatkan connection pool MySQL
  * @returns {Object} - MySQL connection pool
- */
+ */// =========================================================================
+// 👇👇👇 [SKRIPSI] BAGIAN INI ADALAH KODE UNTUK MENGHUBUNGKAN APLIKASI KE DATABASE 👇👇👇
+// =========================================================================
 function getPool() {
   if (!pool) {
     pool = mysql.createPool({

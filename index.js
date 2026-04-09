@@ -27,7 +27,9 @@ console.log('║   🤖 CHATBOT WHATSAPP BERBASIS NLP      ║');
 console.log('║   Express.js + MySQL                     ║');
 console.log('╚══════════════════════════════════════════╝');
 console.log('');
-
+// =========================================================================
+// 👇👇👇 [SKRIPSI] BAGIAN INI ADALAH KODE UTAMA YANG MENJALANKAN SELURUH APLIKASI 👇👇👇
+// =========================================================================
 // 1. Test MySQL
 (async () => {
   console.log('🗄️  [1/4] Mengecek koneksi MySQL...');
